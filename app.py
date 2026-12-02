@@ -13,7 +13,7 @@ model = joblib.load(MODEL_PATH)
 @app.route("/")
 def home():
     """Health check / landing route (ALB health checks hit this)."""
-    return jsonify(status="ok", message="Iris model API is running")
+    return jsonify(status="ok", message="Iris model API  running")
 
 
 @app.route("/predict", methods=["POST"])
